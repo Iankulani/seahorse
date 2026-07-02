@@ -1,5 +1,13 @@
 # Seahorse
 
+[![GitHub stars](https://img.shields.io/github/stars/Iankulani/seahorse?style=for-the-badge&logo=github)](https://github.com/Iankulani/seahorse/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Iankulani/seahorse?style=for-the-badge&logo=github)](https://github.com/Iankulani/seahorse/network)
+[![GitHub watchers](https://img.shields.io/github/watchers/Iankulani/seahorse?style=for-the-badge&logo=github)](https://github.com/Iankulani/seahorse/watchers)
+[![GitHub contributors](https://img.shields.io/github/contributors/Iankulani/seahorse?style=for-the-badge&logo=github)](https://github.com/Iankulani/seahorse/graphs/contributors)
+[![GitHub last commit](https://img.shields.io/github/last-commit/Iankulani/seahorse?style=for-the-badge&logo=git)](https://github.com/Iankulani/seahorse/commits/main)
+[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20macOS-blue?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/Iankulani/seahorse)
+[![Python](https://img.shields.io/badge/python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
 Seahorse is an advanced, multi-channel cyber security orchestration and command execution platform designed to empower organizations, educators, and cyber professionals with a centralized, flexible, and intelligent system for managing cyber operations. Built for modern digital environments, Seahorse integrates seamlessly with widely used communication platforms such as Discord, Slack, Telegram, iMessage, Signal, WhatsApp, and web-based applications, enabling users to issue commands, run simulations, conduct tests, and perform training exercises from virtually anywhere.
 
