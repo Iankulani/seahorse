@@ -34,7 +34,7 @@ The architecture consists of the following key layers:
 
 One of Seahorse’s defining features is its ability to execute commands across multiple communication platforms. Users can issue commands directly from their preferred messaging apps without switching contexts.
 
-For example:
+# For example:
 
 * A cyber security analyst can initiate a network scan from Slack.
 * A trainer can launch a cyber drill via Discord.
